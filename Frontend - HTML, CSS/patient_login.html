@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>City Hospital - Patient Login</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="ambulance-bar">
+    <img src="https://static.vecteezy.com/system/resources/previews/000/497/749/original/vector-ambulance-icon-design.jpg" alt="Ambulance Icon" class="ambulance-icon">        <span>Call Ambulance: 3428974348</span>
+    </div>
+    <header>
+        <div class="nav-container">
+            <div class="hospital-name">City Hospital</div>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="contact.html">Contact Us</a>
+                <div class="dropdown">
+                    <a href="#" class="dropbtn">Login</a>
+                    <div class="dropdown-content">
+                        <a href="patient_login.html">Patient Login</a>
+                        <a href="doctor_login.html">Doctor Login</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="login">
+            <form action="/cgi-bin/patient_login.cgi" method="post">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required>
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required>
+                <button type="submit">Login</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 City Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>
